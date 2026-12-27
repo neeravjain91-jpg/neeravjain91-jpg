@@ -1,0 +1,27 @@
+{
+  "username": "neeravjain91-jpg",
+  "name": "Neerav Jain",
+  "accent": "#d7ff3c",
+  "roles": ["Applied ML Engineer", "Systems Researcher", "B.Tech CSE (AI & ML)"],
+  "chips": ["@neeravjain91-jpg", "building production AI"],
+  "headlines": [
+    "Physics-informed ML, spatiotemporal forecasting & CV.",
+    "Leakage-safe benchmarks. Built beyond the notebook.",
+    "PyTorch, FastAPI, Next.js & WebGL digital twins."
+  ],
+  "about": "I build physics-informed machine learning models, spatiotemporal forecasting systems, computer vision pipelines, and production AI platforms. My work focuses on leakage-safe evaluation protocols, empirical error analysis, and end-to-end deployment from raw telemetry to interactive dashboards.",
+  "now": "building AI engineering projects & contributing to open source.",
+  "links": [
+    {"kind": "website", "label": "AeroPulse-X Live", "handle": "aeropulse-test.vercel.app", "url": "https://aeropulse-test.vercel.app"},
+    {"kind": "website", "label": "Ocean ML Demo", "handle": "code-gules-three.vercel.app", "url": "https://code-gules-three.vercel.app"},
+    {"kind": "github", "label": "GitHub", "handle": "@neeravjain91-jpg", "url": "https://github.com/neeravjain91-jpg"}
+  ],
+  "work_subtitle": "flagship research & engineering",
+  "projects": [
+    {"repo": "final-aeropulse", "description": "Mission-aware AI digital twin & RUL prognostics for UAV engines (SIH26054, 308 tests).", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "-Satellite-Embedding", "description": "Conv2D-GRU reconstructing 3D North Indian Ocean temperatures from 7 satellites.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "major-forest-fire", "description": "Multimodal wildfire persistence forecasting with LOGRO spatial CV across India.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "signature-v", "description": "Writer-independent banking signature verification & fraud risk engine (53 tests).", "language": "Python", "language_color": "#3572A5"}
+  ],
+  "tools": ["py", "pytorch", "sklearn", "ts", "nextjs", "react", "fastapi", "postgres", "sqlite", "docker", "githubactions", "vercel"]
+}
